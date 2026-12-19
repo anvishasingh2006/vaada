@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.aws-sam/
+node_modules/
+.env
+
+# Python virtual environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# macOS
+.DS_Store
+
+# Build artifacts
+build/
+dist/
+*.egg-info/

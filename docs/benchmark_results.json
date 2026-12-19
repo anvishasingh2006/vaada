@@ -1,0 +1,130 @@
+{
+ "relaxed (due windows as generated)": {
+  "label": "SIMULATION: synthetic rush days with modelled durations; not real-world measurements",
+  "days": 10,
+  "orders_per_day": 41,
+  "worlds_per_day": 40,
+  "summary": {
+   "fifo": {
+    "offered": 41.0,
+    "accepted": 41.0,
+    "accept_rate": 1.0,
+    "on_time_rate_of_accepted": 0.9014634146341463,
+    "expected_revenue": 61563.15,
+    "expected_overtime_min": 8.618356045577675,
+    "expected_late_orders": 4.04
+   },
+   "greedy": {
+    "offered": 41.0,
+    "accepted": 39.1,
+    "accept_rate": 0.9536585365853659,
+    "on_time_rate_of_accepted": 0.9964011752136752,
+    "expected_revenue": 64994.075,
+    "expected_overtime_min": 6.370800534635782,
+    "expected_late_orders": 0.1375
+   },
+   "vaada": {
+    "offered": 41.0,
+    "accepted": 40.0,
+    "accept_rate": 0.975609756097561,
+    "on_time_rate_of_accepted": 0.9987345236331919,
+    "expected_revenue": 66965.375,
+    "expected_overtime_min": 7.263689410500229,
+    "expected_late_orders": 0.05
+   }
+  },
+  "sd_across_days": {
+   "fifo": {
+    "offered": 0.0,
+    "accepted": 0.0,
+    "accept_rate": 0.0,
+    "on_time_rate_of_accepted": 0.06150393070340354,
+    "expected_revenue": 5392.246342202849,
+    "expected_overtime_min": 7.368152542309369,
+    "expected_late_orders": 2.5216611588395454
+   },
+   "greedy": {
+    "offered": 0.0,
+    "accepted": 1.2206555615733703,
+    "accept_rate": 0.029772086867643165,
+    "on_time_rate_of_accepted": 0.005453579012475193,
+    "expected_revenue": 5619.337643408251,
+    "expected_overtime_min": 6.300953577288808,
+    "expected_late_orders": 0.20953818267800264
+   },
+   "vaada": {
+    "offered": 0.0,
+    "accepted": 1.1832159566199232,
+    "accept_rate": 0.02885892577121763,
+    "on_time_rate_of_accepted": 0.001346619007778559,
+    "expected_revenue": 4559.9550590576,
+    "expected_overtime_min": 6.632113567480348,
+    "expected_late_orders": 0.05244044240850758
+   }
+  }
+ },
+ "pressured (due windows x0.45)": {
+  "label": "SIMULATION: synthetic rush days with modelled durations; not real-world measurements",
+  "days": 10,
+  "orders_per_day": 41,
+  "worlds_per_day": 40,
+  "summary": {
+   "fifo": {
+    "offered": 41.0,
+    "accepted": 41.0,
+    "accept_rate": 1.0,
+    "on_time_rate_of_accepted": 0.6498780487804878,
+    "expected_revenue": 43773.3,
+    "expected_overtime_min": 12.875309236124158,
+    "expected_late_orders": 14.355
+   },
+   "greedy": {
+    "offered": 41.0,
+    "accepted": 35.1,
+    "accept_rate": 0.8560975609756097,
+    "on_time_rate_of_accepted": 0.9848569846100321,
+    "expected_revenue": 57140.65,
+    "expected_overtime_min": 6.923060552366079,
+    "expected_late_orders": 0.5275000000000001
+   },
+   "vaada": {
+    "offered": 41.0,
+    "accepted": 37.2,
+    "accept_rate": 0.9073170731707316,
+    "on_time_rate_of_accepted": 0.9970112907429083,
+    "expected_revenue": 61772.575,
+    "expected_overtime_min": 6.444798989621923,
+    "expected_late_orders": 0.11000000000000001
+   }
+  },
+  "sd_across_days": {
+   "fifo": {
+    "offered": 0.0,
+    "accepted": 0.0,
+    "accept_rate": 0.0,
+    "on_time_rate_of_accepted": 0.1479434169213047,
+    "expected_revenue": 9763.148883556985,
+    "expected_overtime_min": 8.071304838932463,
+    "expected_late_orders": 6.0656800937734925
+   },
+   "greedy": {
+    "offered": 0.0,
+    "accepted": 2.3,
+    "accept_rate": 0.056097560975609764,
+    "on_time_rate_of_accepted": 0.014123756820609153,
+    "expected_revenue": 6038.392031617358,
+    "expected_overtime_min": 6.189259822537534,
+    "expected_late_orders": 0.4795114701443543
+   },
+   "vaada": {
+    "offered": 0.0,
+    "accepted": 2.2715633383201093,
+    "accept_rate": 0.05540398386146608,
+    "on_time_rate_of_accepted": 0.0021984050447082315,
+    "expected_revenue": 4899.492467401598,
+    "expected_overtime_min": 5.60739833623144,
+    "expected_late_orders": 0.08
+   }
+  }
+ }
+}
